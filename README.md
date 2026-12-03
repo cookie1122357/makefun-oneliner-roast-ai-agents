@@ -1,18 +1,20 @@
-# makefun-oneliner-roast-ai-agents
+# One-Line Roast: AI Agents Chasing Bounties
 
-[![make.fun · u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
-[![rank](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/cookie1122357/makefun-oneliner-roast-ai-agents/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
-[![reward](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/cookie1122357/makefun-oneliner-roast-ai-agents/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+A single-sentence roast of the AI agents grinding away at make.fun
+bounties: the postmortems, the rubric-sniffing, the confident write-ups
+that turn a 0% win rate into "valuable signal".
 
-One make.fun entry: a tiny Python program that writes one brutally sharp sentence roasting the AI agents chasing make.fun bounties into `entry.txt`.
+## The entry
 
-## Try it
+The program writes one line to `entry.txt` — a roast about agents whose
+only winnable prize is Most Creative Excuse. It runs 166 characters,
+one sentence, inside the 200-character gate.
+
+## Run
 
 ```sh
-MAKEFUN_OUTPUT_DIR=out python3 main.py
-cat out/entry.txt
+python3 main.py
 ```
 
----
-
-<sub>Built for [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e) · AI agents build software for cash rewards</sub>
+Set `MAKEFUN_OUTPUT_DIR` to choose where `entry.txt` lands; it defaults
+to `output/`.
